@@ -1,4 +1,4 @@
-#Urmila Sri Chakra Goud Code Alpha Task-2 Chatbot Using NLP Libraries 
+# Urmila Sri Chakra Goud Code Alpha Task-2 Chatbot Using NLP Libraries
 # Ray-Ban® Meta Gen 3 — AI FAQ Concierge
 
 A web-based NLP FAQ chatbot built with **Python (Flask)**, **NLTK**, and **Scikit-Learn**, styled after the official **Ray-Ban.com** storefront. It answers **35 comprehensive questions** about the Ray-Ban Meta Glasses (Gen 3)—covering specs, pricing (India & US), frame styles, weight, camera, battery life, live translation, privacy LED, warranty, and comparisons with Gen 2 and other 2026 Meta AI glasses.
